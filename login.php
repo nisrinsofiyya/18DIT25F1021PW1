@@ -9,7 +9,16 @@
  * Academic Session: Session II : 2026/2027
  */
 
+session_set_cookie_params([
+    'lifetime' => 0,
+    'path' => '/',
+    'secure' => false,
+    'httponly' => true,
+    'samesite' => 'Lax'
+]);
+
 session_start();
+
 $users = require __DIR__ . '/data/users.php';
 
 $error = '';

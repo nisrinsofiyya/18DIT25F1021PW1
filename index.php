@@ -9,12 +9,8 @@
  * Academic Session: Session II : 2026/2027
  */
 
-session_start();
 
-if (!isset($_SESSION['user'])) {
-    header('Location: login.php');
-    exit;
-}
+require_once __DIR__ . '/includes/auth.php';
 
 require_once __DIR__ . '/includes/config.php';
 
