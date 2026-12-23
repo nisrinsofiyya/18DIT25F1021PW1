@@ -9,6 +9,7 @@
  * Academic Session: Session II : 2026/2027
  */
 
+require_once __DIR__ . '/includes/auth.php';
 require_once __DIR__ . '/includes/config.php';
 
 if (
